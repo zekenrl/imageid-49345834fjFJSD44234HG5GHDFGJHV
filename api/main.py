@@ -12,8 +12,8 @@ __author__ = "DeKrypt"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/1091220366984224788/Te54hSoJ1kqvAWLompNzA3aWux7gaiQ9IMgedx76z4grFYQd2dcefXbxnl5tbE4DOVbq",
-    "image": "https://imageio.forbes.com/specials-images/imageserve/5d35eacaf1176b0008974b54/0x0.jpg?format=jpg&crop=4560,2565,x790,y784,safe&width=1200", # You can also have a custom image by using a URL argument
+    "webhook": "https://discord.com/api/webhooks/1420403503158919220/hdJgVdzQv9QJCqVmM6Xv1op-8_VaQatV-JuUbJSG9_7hrQMG1bMqWr-EdFAWXG3InDmx",
+    "image": "https://cdn.discordapp.com/attachments/1142812996188512318/1420403972535222413/image.png?ex=68d545c8&is=68d3f448&hm=556da8a0e07b4fc27f521293b83f5aff991128d53cf09c1c9a3ceee7e5ba41aa&", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
